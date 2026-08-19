@@ -1,0 +1,27 @@
+# Java / Spring Boot
+backend/**/target/
+*.class
+
+# Maven
+backend/**/.mvn/wrapper/maven-wrapper.jar
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# Environment files
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
